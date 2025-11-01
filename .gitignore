@@ -1,0 +1,11 @@
+.vscode
+.venv
+.venv1
+.env
+
+rag/.rvenv
+weather/.wenv
+
+__pycache__
+
+rag/chroma_db
