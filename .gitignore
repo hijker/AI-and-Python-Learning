@@ -9,3 +9,4 @@ weather/.wenv
 __pycache__
 
 rag/chroma_db
+/.idea
